@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>Lab 2 – Mapa web con ArcGIS | Col. Narvarte</title>
+
+  <!-- Clave de API de ArcGIS Location Platform (aplicación pública, limitada a mikemagg22-hash.github.io,
+       privilegio: mapas base + acceso al mapa web y a la capa de puntos) -->
+  <script>
+    var esriConfig = {
+      apiKey: "AAPTaNrSxdZtTUYYu_dh9Msnn2w..wfARtMmlw1fzvAcGrnLkNizAW2ETcc4Q1cWu-3vLzMCYqwCpcO51baYJv5JVQBiMxH51vsaTSzfr-sj9_v9tXRQ8MRYJawv6l3XFwKnOzl33FXIhdYzJpokLzTh5jyQJRla7G068gunpg4DW2v8ggb-vYxN2R8Qg3Z-qw366XZn0Z59FNroyNagst9wAzk_ibaGDUJ8xEJXKgsFcmcYyUB3qA0nwiH2yKPIkaoixDgYKF2ZMpFhBTVUueWdpumziKB9CitjWAT1_LJ8PJfdv",
+      portalUrl: "https://mikemagg22ss.maps.arcgis.com"
+    };
+  </script>
+
+  <!-- Calcite Design System -->
+  <script type="module" src="https://js.arcgis.com/calcite-components/3.3.3/calcite.esm.js"></script>
+  <!-- ArcGIS Maps SDK for JavaScript (core) -->
+  <script src="https://js.arcgis.com/4.34/"></script>
+  <!-- Map components -->
+  <script type="module" src="https://js.arcgis.com/4.34/map-components/"></script>
+  <link rel="stylesheet" href="https://js.arcgis.com/4.34/esri/themes/light/main.css" />
+
+  <style>
+    html, body { height: 100%; margin: 0; font-family: "Avenir Next", "Segoe UI", Arial, sans-serif; }
+    header { height: 58px; box-sizing: border-box; padding: 8px 16px; background: #6b1d2f; color: #fff; }
+    header h1 { margin: 0; font-size: 17px; }
+    header p { margin: 2px 0 0; font-size: 12px; opacity: .9; }
+    arcgis-map { display: block; height: calc(100% - 58px); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Comercios y servicios aportados a OpenStreetMap – Col. Narvarte, CDMX</h1>
+    <p>Lab 2: Creating web maps using ArcGIS Online · Web Mapping 2026 (MIIGAiK) · Miguel Ángel González García</p>
+  </header>
+
+  <!-- Mapa web guardado en ArcGIS Online (item id) -->
+  <arcgis-map item-id="106aa8e11cff4d57adcf68ebc8f983fe">
+    <arcgis-zoom slot="top-left"></arcgis-zoom>
+    <arcgis-home slot="top-left"></arcgis-home>
+    <arcgis-expand slot="top-right" expanded expand-tooltip="Leyenda">
+      <arcgis-legend></arcgis-legend>
+    </arcgis-expand>
+    <arcgis-scale-bar slot="bottom-left" unit="metric"></arcgis-scale-bar>
+  </arcgis-map>
+</body>
+</html>
